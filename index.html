@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kabinet — Price intelligence and liquidity for collectibles</title>
+<meta name="description" content="Kabinet brings price intelligence and liquidity to collectibles, starting with coins. Three products, one record: Appraisal estimates, Concierge coin sourcing and Portfolio collection records. Operated by Cabinet Ltda.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kabinet">
+<meta property="og:title" content="Kabinet — Price intelligence and liquidity for collectibles">
+<meta property="og:description" content="Three products, one purpose: Appraisal tells you what a coin is worth, Concierge finds the one you’re missing, Portfolio keeps the record.">
+<meta property="og:image" content="https://lyth.digital/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Kabinet wordmark">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"Kabinet",
+  "alternateName":"KABINET 1565",
+  "legalName":"Cabinet Ltda.",
+  "url":"https://kabinetcollectors.com",
+  "email":"hello@kabinetcollectors.com",
+  "description":"Price intelligence and liquidity for collectibles, starting with coins: Appraisal, Concierge and Portfolio.",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Rua Bernardo Guimarães, 2717, Sala 703",
+    "addressLocality":"Belo Horizonte",
+    "addressRegion":"MG",
+    "postalCode":"30140-085",
+    "addressCountry":"BR"
+  },
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Kabinet Appraisal","description":"Value ranges for coins drawn from published results for comparable examples."}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Kabinet Concierge","description":"Coin sourcing across auctions and dealers, with every candidate vetted."}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Kabinet Portfolio","description":"A shareable record of a whole collection, valued against recent sales."}}
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#15171B; --ink-soft:#3A3E44;
+    --board:#E9E8E3; --vellum:#F5F4F1;
+    --patina:#2E5F55; --patina-lift:#5E9A8C;
+    --brass:#94753F; --brass-lift:#C7A66E;
+    --pewter:#7E817C; --rule:rgba(21,23,27,.16); --rule-dark:rgba(233,232,227,.18);
+    --display:"Bodoni Moda","Didot","Times New Roman",serif;
+    --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+    --mono:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;
+    --gutter:clamp(20px,5vw,72px); --maxw:1240px;
+    --lift:0 1px 0 rgba(21,23,27,.05),0 24px 44px -34px rgba(21,23,27,.5);
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px;}
+  body{margin:0;background:var(--board);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  a{color:inherit;}
+  ::selection{background:var(--patina);color:var(--vellum);}
+  :focus-visible{outline:2px solid var(--patina);outline-offset:3px;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter);}
+  .tm{font-family:var(--body);font-weight:500;font-size:.55em;letter-spacing:0;vertical-align:super;line-height:0;margin-left:-.1em;}
+  .mono{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+
+  /* top strip: a shortcut to the most-asked-for product */
+  .topstrip{background:var(--ink);color:var(--board);}
+  .topstrip-inner{display:flex;justify-content:center;align-items:center;gap:10px 18px;flex-wrap:wrap;min-height:38px;padding-top:8px;padding-bottom:8px;text-align:center;}
+  .topstrip span{font-size:13.5px;color:rgba(233,232,227,.78);}
+  .topstrip a{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-lift);text-decoration:none;}
+  .topstrip a:hover{color:var(--board);}
+
+  /* masthead */
+  .masthead{border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:30;background:rgba(233,232,227,.93);backdrop-filter:saturate(140%) blur(8px);-webkit-backdrop-filter:saturate(140%) blur(8px);}
+  .masthead-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:66px;position:relative;}
+  .wordmark{font-family:var(--display);font-weight:500;font-size:20px;letter-spacing:.30em;text-transform:uppercase;text-decoration:none;padding-left:.30em;white-space:nowrap;}
+  .nav{display:flex;gap:26px;align-items:center;}
+  .nav > a,.nav-trigger{font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;color:var(--ink-soft);}
+  .nav > a:hover,.nav-trigger:hover,.nav-trigger[aria-expanded="true"]{color:var(--patina);}
+  .nav .nav-cta{color:var(--patina);}
+  .nav-trigger{display:inline-flex;align-items:center;gap:7px;background:none;border:0;padding:0;cursor:pointer;}
+  .nav-trigger svg{width:9px;height:9px;transition:transform .2s ease;}
+  .nav-trigger[aria-expanded="true"] svg{transform:rotate(180deg);}
+  @media (max-width:900px){.nav > a:not(.nav-cta){display:none;}}
+
+  /* products menu */
+  .menu{position:absolute;top:calc(100% + 1px);right:var(--gutter);width:min(560px,calc(100vw - 2 * var(--gutter)));background:var(--vellum);border:1px solid var(--rule);box-shadow:var(--lift);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s ease,transform .18s ease,visibility 0s linear .18s;}
+  .menu.is-open{opacity:1;visibility:visible;transform:none;transition:opacity .18s ease,transform .18s ease;}
+  .menu-head{display:flex;justify-content:space-between;align-items:baseline;padding:14px 22px;border-bottom:1px solid var(--rule);color:var(--pewter);}
+  .menu-item{display:grid;grid-template-columns:28px 1fr auto;gap:4px 14px;align-items:baseline;padding:16px 22px;border-bottom:1px solid var(--rule);text-decoration:none;transition:background .15s ease;}
+  .menu-item:hover{background:var(--board);}
+  .menu-item .num{font-family:var(--display);font-size:18px;color:var(--patina);}
+  .menu-item .name{font-family:var(--display);font-size:22px;font-weight:500;line-height:1.15;}
+  .menu-item .line{grid-column:2 / 4;font-size:14px;color:var(--ink-soft);line-height:1.5;}
+  .menu-item .pill{font-size:12px;font-weight:500;color:var(--patina);white-space:nowrap;}
+  .menu-item .pill.soon{color:var(--pewter);}
+  .menu-foot{display:block;padding:13px 22px;font-size:14px;color:var(--patina);text-decoration:none;}
+  .menu-foot:hover{background:var(--board);}
+
+  /* shared section scaffolding */
+  .band{padding-top:clamp(56px,7vw,100px);padding-bottom:clamp(56px,7vw,100px);}
+  .band-rule{border-top:1px solid var(--rule);}
+  .split{display:grid;grid-template-columns:210px 1fr;gap:clamp(24px,4vw,56px);}
+  .split > *{min-width:0;}
+  @media (max-width:820px){.split{grid-template-columns:1fr;gap:18px;}}
+  .side{font-family:var(--display);font-style:italic;font-weight:400;font-size:21px;line-height:1.3;color:var(--patina);margin:0;}
+  .h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0;max-width:20ch;}
+  .body-copy{max-width:56ch;color:var(--ink-soft);margin:20px 0 0;}
+  .lede-sm{font-family:var(--display);font-weight:400;font-size:clamp(19px,2.1vw,24px);line-height:1.45;max-width:34ch;margin:16px 0 0;color:var(--ink-soft);}
+
+  /* status marks (shared) */
+  .status{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:500;color:var(--patina);}
+  .status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--patina);flex:none;}
+  .status-soon{color:var(--pewter);}
+  .status-soon::before{background:transparent;border:1.5px solid var(--pewter);}
+
+  /* buttons */
+  .cta{display:inline-block;text-decoration:none;background:var(--patina);color:var(--vellum);font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;padding:16px 30px;transition:background .2s ease;}
+  .cta:hover{background:var(--ink);}
+  .cta-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);}
+  .cta-ghost:hover{background:var(--ink);color:var(--vellum);}
+  .quiet-link{font-size:15.5px;color:var(--ink);text-underline-offset:5px;text-decoration-thickness:1px;}
+  .quiet-link:hover{color:var(--patina);}
+  .arrow-link{font-size:15px;font-weight:500;color:var(--patina);text-decoration:none;display:inline-flex;gap:8px;align-items:center;}
+  .arrow-link::after{content:"→";transition:transform .2s ease;}
+  .arrow-link:hover::after{transform:translateX(3px);}
+
+  /* hero */
+  .hero{padding-top:clamp(48px,7vw,92px);padding-bottom:clamp(40px,5vw,64px);}
+  .hero-grid{display:grid;grid-template-columns:1.22fr .78fr;gap:clamp(28px,5vw,72px);align-items:center;}
+  .hero-grid > *{min-width:0;}
+  @media (max-width:940px){.hero-grid{grid-template-columns:1fr;}}
+  .eyebrow{color:var(--patina);margin:0 0 22px;}
+  .hero h1{font-family:var(--display);font-weight:500;font-size:clamp(42px,5.5vw,78px);line-height:.98;letter-spacing:-.02em;margin:0;}
+  .hero h1 span{display:block;}
+  .hero h1 .soft{font-style:italic;font-weight:400;color:var(--patina);}
+  .hero-sub{max-width:46ch;margin:28px 0 0;font-size:clamp(16.5px,1.6vw,19px);line-height:1.6;color:var(--ink-soft);}
+  .actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px;margin-top:34px;}
+
+  /* medallion */
+  .medal{display:block;width:100%;max-width:380px;justify-self:end;height:auto;}
+  @media (max-width:940px){.medal{justify-self:center;max-width:300px;}}
+  .medal .face{fill:var(--vellum);stroke:var(--brass);stroke-width:1.2;}
+  .medal .bead{fill:var(--brass);}
+  .medal .hair{fill:none;stroke:var(--brass);stroke-width:.6;}
+  .medal .rim-text{font-family:var(--display);font-size:15px;font-weight:500;fill:var(--brass);letter-spacing:.2em;}
+  .medal .braid path{fill:none;stroke:var(--brass);stroke-width:.5;stroke-opacity:.85;}
+  .medal .rosette circle{fill:none;stroke:var(--patina);stroke-width:.55;stroke-opacity:.72;stroke-dasharray:516;stroke-dashoffset:516;animation:draw 2.4s cubic-bezier(.45,0,.2,1) forwards;}
+  .medal .seed path{fill:none;stroke:var(--patina);stroke-width:.5;}
+  .medal .center{fill:var(--vellum);stroke:var(--brass);stroke-width:.8;}
+  .medal .center-text{font-family:var(--display);font-size:19px;font-weight:500;fill:var(--patina);letter-spacing:.06em;}
+  @keyframes draw{to{stroke-dashoffset:0;}}
+
+  /* product map (the three products at a glance) */
+  .map{margin-top:clamp(48px,6vw,80px);}
+  .map-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px 24px;flex-wrap:wrap;margin-bottom:14px;}
+  .map-head .mono{color:var(--pewter);}
+  .map-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);}
+  @media (max-width:900px){.map-grid{grid-template-columns:1fr;}}
+  .map-card{display:flex;flex-direction:column;background:var(--board);padding:26px 26px 24px;text-decoration:none;transition:background .2s ease;min-width:0;}
+  .map-card:hover{background:var(--vellum);}
+  .map-kicker{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:var(--patina);}
+  .map-kicker .n{font-family:var(--display);font-size:22px;letter-spacing:0;text-transform:none;}
+  .map-card h3{font-family:var(--display);font-weight:500;font-size:34px;line-height:1.05;letter-spacing:-.01em;margin:18px 0 0;}
+  .map-card .line{font-family:var(--display);font-style:italic;font-size:19px;line-height:1.35;color:var(--ink-soft);margin:6px 0 0;}
+  .map-card .for{font-size:14.5px;line-height:1.55;color:var(--ink-soft);margin:16px 0 0;padding-top:14px;border-top:1px solid var(--rule);}
+  .map-card .for b{font-weight:600;color:var(--ink);}
+  .map-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:20px;}
+  .map-foot .go{font-size:14px;font-weight:500;color:var(--patina);}
+  .map-card:hover .go{text-decoration:underline;text-underline-offset:4px;}
+
+  /* purpose */
+  .thesis .lede{font-family:var(--display);font-weight:400;font-size:clamp(24px,2.8vw,34px);line-height:1.3;max-width:24ch;margin:0;}
+  .thesis .follow{font-family:var(--display);font-weight:400;font-size:clamp(19px,2.1vw,24px);line-height:1.45;max-width:30ch;margin:18px 0 0;color:var(--ink-soft);}
+  .pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:40px;}
+  @media (max-width:760px){.pillars{grid-template-columns:1fr;}}
+  .pillar{background:var(--board);padding:28px 28px 26px;display:flex;flex-direction:column;}
+  .pillar .mono{color:var(--patina);}
+  .pillar h3{font-family:var(--display);font-weight:500;font-size:28px;line-height:1.12;margin:12px 0 0;}
+  .pillar p{margin:12px 0 18px;color:var(--ink-soft);font-size:15.5px;line-height:1.62;}
+  .pillar .via{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:auto;padding-top:14px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--pewter);}
+  .pillar .via a{color:var(--ink);font-weight:500;text-underline-offset:4px;}
+  .pillar .via a:hover{color:var(--patina);}
+
+  /* who it's for: persona finder */
+  .finder{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);margin-top:34px;border:1px solid var(--rule);background:var(--vellum);box-shadow:var(--lift);}
+  @media (max-width:900px){.finder{grid-template-columns:1fr;}}
+  .finder-list{list-style:none;margin:0;padding:0;border-right:1px solid var(--rule);}
+  @media (max-width:900px){.finder-list{border-right:0;border-bottom:1px solid var(--rule);}}
+  .finder-list li{border-bottom:1px solid var(--rule);}
+  .finder-list li:last-child{border-bottom:0;}
+  .persona{appearance:none;border:0;background:none;width:100%;text-align:left;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:18px 22px;color:var(--ink);font:inherit;border-left:2px solid transparent;transition:background .2s ease,border-color .2s ease;}
+  .persona:hover{background:var(--board);}
+  .persona .say{font-family:var(--display);font-size:19px;line-height:1.3;}
+  .persona .who{grid-column:1;font-size:12.5px;font-weight:600;color:var(--pewter);letter-spacing:.02em;}
+  .persona .chev{grid-row:1 / 3;grid-column:2;align-self:center;color:var(--pewter);transition:transform .2s ease,color .2s ease;}
+  .persona[aria-selected="true"]{background:var(--board);border-left-color:var(--patina);}
+  .persona[aria-selected="true"] .say{color:var(--patina);}
+  .persona[aria-selected="true"] .chev{color:var(--patina);transform:translateX(3px);}
+  .finder-panel{padding:26px 28px 28px;}
+  .js .finder-panel:not(.is-active){display:none;}
+  .finder-panel + .finder-panel{border-top:1px solid var(--rule);}
+  .js .finder-panel + .finder-panel{border-top:0;}
+  .finder-panel .mono{color:var(--pewter);}
+  .route{margin:16px 0 0;padding:0;list-style:none;}
+  .route li{display:grid;grid-template-columns:82px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--rule);}
+  .route li:last-child{border-bottom:1px solid var(--rule);}
+  .route .step{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--patina);padding-top:7px;}
+  .route h4{font-family:var(--display);font-weight:500;font-size:26px;line-height:1.1;margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;}
+  .route h4 .status{font-family:var(--body);}
+  .route p{margin:8px 0 10px;font-size:15.5px;line-height:1.6;color:var(--ink-soft);}
+  @media (max-width:520px){.route li{grid-template-columns:1fr;gap:4px;}}
+  .fade-in{animation:fadeIn .32s ease both;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:none;}}
+
+  /* product deep dives */
+  .prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;padding-top:clamp(44px,5vw,72px);margin-top:clamp(44px,5vw,72px);border-top:1px solid var(--rule);}
+  .prod:first-of-type{margin-top:40px;}
+  .prod--flip .prod-info{order:2;}
+  @media (max-width:940px){.prod{grid-template-columns:1fr;}.prod--flip .prod-info{order:0;}}
+  .prod-kicker{display:flex;gap:14px;align-items:baseline;color:var(--patina);}
+  .prod-kicker .n{font-family:var(--display);font-size:22px;letter-spacing:0;text-transform:none;}
+  .prod h3{font-family:var(--display);font-weight:500;font-size:clamp(40px,4.6vw,58px);line-height:1;letter-spacing:-.015em;margin:16px 0 0;}
+  .prod .status{margin-top:14px;}
+  .prod-line{font-family:var(--display);font-style:italic;font-size:clamp(21px,2.2vw,26px);line-height:1.3;margin:22px 0 0;color:var(--ink);}
+  .prod-desc{margin:12px 0 0;color:var(--ink-soft);max-width:48ch;}
+  .prod-sub{margin:28px 0 0;color:var(--pewter);}
+  .for-list{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--rule);}
+  .for-list li{padding:10px 0 10px 22px;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.5;position:relative;}
+  .for-list li::before{content:"";position:absolute;left:2px;top:19px;width:10px;height:1px;background:var(--patina);}
+  .steps{list-style:none;counter-reset:step;margin:10px 0 0;padding:0;border-top:1px solid var(--rule);}
+  .steps li{counter-increment:step;position:relative;padding:11px 0 11px 34px;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.5;color:var(--ink);}
+  .steps li::before{content:counter(step);position:absolute;left:2px;top:6px;font-family:var(--display);font-size:22px;line-height:1.2;color:var(--patina);}
+  .prod .actions{margin-top:30px;}
+  .prod-note{margin:16px 0 0;font-size:13.5px;color:var(--pewter);max-width:52ch;}
+
+  /* product mockups */
+  .mock{background:var(--vellum);border:1px solid var(--rule);box-shadow:var(--lift);font-size:14.5px;}
+  @media (min-width:941px){.mock{position:sticky;top:96px;}}
+  .mock-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 22px;border-bottom:1px solid var(--rule);}
+  .mock-title{font-family:var(--display);font-size:20px;font-weight:500;}
+  .mock-tag{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--pewter);}
+  .mock-body{padding:20px 22px 22px;}
+  .mock-foot{padding:12px 22px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--pewter);}
+  .lbl{display:block;font-size:12px;font-weight:600;color:var(--pewter);letter-spacing:.02em;}
+  .mini-coins{display:flex;gap:10px;flex:none;}
+  .mini-coin{width:64px;height:64px;display:block;}
+  .mini-coin .rim{fill:var(--board);stroke:var(--brass);stroke-width:1.4;}
+  .mini-coin .hair{fill:none;stroke:var(--brass);stroke-width:.7;}
+  .mini-coin .ros circle{fill:none;stroke:var(--patina);stroke-width:.6;stroke-opacity:.7;}
+  .mini-coin .ros path{fill:none;stroke:var(--brass);stroke-width:.6;}
+
+  .ap-id{display:flex;gap:18px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--rule);}
+  .ap-id dl{margin:0;display:grid;gap:8px;}
+  .ap-id dd{margin:2px 0 0;font-size:15px;}
+  .ap-range{padding:18px 0 4px;}
+  .ap-value{display:block;font-family:var(--display);font-size:clamp(30px,3.4vw,40px);font-weight:500;line-height:1.1;margin-top:4px;letter-spacing:-.01em;white-space:nowrap;}
+  .scale{position:relative;height:46px;margin:14px 0 0;}
+  .scale-line{position:absolute;left:0;right:0;top:18px;height:1px;background:var(--rule);}
+  .scale-band{position:absolute;top:10px;height:17px;background:rgba(46,95,85,.14);border-left:1px solid var(--patina);border-right:1px solid var(--patina);}
+  .scale .dot{position:absolute;top:14px;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--ink-soft);opacity:.75;}
+  .scale .dot.hi{background:var(--patina);opacity:1;}
+  .scale-axis{position:absolute;left:0;right:0;top:30px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:10.5px;color:var(--pewter);letter-spacing:.04em;}
+  .ap-note{margin:12px 0 0;font-size:13px;color:var(--ink-soft);}
+
+  .brief{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin:0;}
+  .brief > div{background:var(--board);padding:11px 13px;min-width:0;}
+  .brief dd{margin:3px 0 0;font-size:14.5px;}
+  @media (max-width:520px){.brief dd{font-size:13.5px;}.brief > div{padding:10px;}}
+  .cands{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px;}
+  .cands th{text-align:left;font-size:12px;font-weight:600;color:var(--pewter);padding:8px 8px 8px 0;border-bottom:1px solid var(--rule);}
+  .cands td{padding:11px 8px 11px 0;border-bottom:1px solid var(--rule);vertical-align:top;}
+  .cands td:last-child,.cands th:last-child{padding-right:0;}
+  .cands .num{font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .cands tr.pick td{background:rgba(46,95,85,.07);}
+  .cands tr.pick td:first-child{box-shadow:inset 2px 0 0 var(--patina);padding-left:10px;}
+  .flag{font-size:12.5px;font-weight:500;white-space:nowrap;}
+  .flag.ok{color:var(--patina);}
+  .flag.no{color:var(--pewter);}
+  .flag.warn{color:var(--brass);}
+  .cands td:nth-child(2),.cands td:nth-child(3){white-space:nowrap;}
+  @media (max-width:520px){.cands{font-size:13px;}.cands .flag{font-size:12px;white-space:normal;}}
+  .approve{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;}
+  .approve p{margin:0;font-size:13.5px;color:var(--ink-soft);}
+  .fake-btns{display:flex;gap:8px;}
+  .fake-btn{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:9px 14px;background:var(--patina);color:var(--vellum);}
+  .fake-btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule);}
+
+  .pf-sum{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;align-items:flex-end;padding-bottom:16px;border-bottom:1px solid var(--rule);}
+  .pf-sum .ap-value{font-size:clamp(24px,2.6vw,30px);white-space:nowrap;}
+  .pf-sum .count{text-align:right;font-size:13px;color:var(--ink-soft);}
+  .holdings{width:100%;border-collapse:collapse;font-size:14px;}
+  .holdings td{padding:11px 0;border-bottom:1px solid var(--rule);}
+  .holdings td + td{padding-left:10px;}
+  .holdings .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .holdings .g{color:var(--pewter);font-size:13px;white-space:nowrap;}
+  .holdings .more td{color:var(--pewter);font-size:13px;border-bottom:0;}
+  .share{margin-top:10px;padding-top:14px;border-top:1px solid var(--rule);display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .chip{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:7px 11px;border:1px solid var(--rule);color:var(--ink-soft);}
+  .chip.on{border-color:var(--patina);color:var(--patina);}
+
+  /* record */
+  .record-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,5vw,64px);align-items:start;}
+  .record-grid > *{min-width:0;}
+  @media (max-width:940px){.record-grid{grid-template-columns:1fr;}}
+  .flow{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--rule);}
+  .flow li{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:15px;line-height:1.5;color:var(--ink-soft);}
+  .flow b{font-family:var(--display);font-weight:500;font-size:19px;color:var(--ink);}
+  .record{background:var(--vellum);border:1px solid var(--rule);box-shadow:var(--lift);}
+  .record-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 22px;border-bottom:1px solid var(--rule);}
+  .record-title{font-family:var(--display);font-size:20px;font-weight:500;}
+  .record-state{font-size:13px;font-weight:500;color:var(--patina);}
+  .record-state.is-planned{color:var(--pewter);}
+  .tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--rule);}
+  .tab{appearance:none;border:0;background:none;cursor:pointer;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--pewter);padding:11px 13px;border-right:1px solid var(--rule);border-bottom:2px solid transparent;transition:color .2s ease,border-color .2s ease;}
+  .tab:last-child{border-right:0;}
+  .tab:hover{color:var(--ink);}
+  .tab[aria-selected="true"]{color:var(--patina);border-bottom-color:var(--patina);}
+  .fields{padding:6px 22px 20px;margin:0;}
+  .field{padding:14px 0;border-bottom:1px solid var(--rule);}
+  .field:last-child{border-bottom:0;}
+  .field dt{display:flex;justify-content:space-between;gap:12px;font-size:12.5px;font-weight:600;color:var(--pewter);letter-spacing:.02em;}
+  .field dt .uses{font-family:var(--mono);font-size:9.5px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:var(--patina);text-align:right;}
+  .field dd{margin:5px 0 0;font-size:15.5px;line-height:1.5;color:var(--ink);transition:opacity .28s ease,transform .28s ease;}
+  .field dd.is-swapping{opacity:0;transform:translateY(4px);}
+  .record-foot{padding:12px 22px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--pewter);}
+
+  /* principles */
+  .principles{list-style:none;margin:0;padding:0;}
+  .principles li{border-top:1px solid var(--rule);padding:24px 0;display:grid;grid-template-columns:260px 1fr;gap:clamp(14px,3vw,40px);}
+  .principles li:last-child{border-bottom:1px solid var(--rule);}
+  @media (max-width:820px){.principles li{grid-template-columns:1fr;gap:8px;}}
+  .principles h3{font-family:var(--display);font-weight:500;font-size:22px;line-height:1.25;margin:0;}
+  .principles p{margin:0;color:var(--ink-soft);font-size:16px;max-width:58ch;}
+
+  /* 1565 story */
+  .story{background:var(--ink);color:var(--board);}
+  .story .side{color:var(--patina-lift);}
+  .numeral{font-family:var(--display);font-weight:400;font-size:clamp(104px,17vw,220px);line-height:.82;letter-spacing:-.03em;color:var(--brass-lift);margin:0;}
+  .story h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3.4vw,40px);line-height:1.2;margin:28px 0 0;max-width:22ch;}
+  .story p{max-width:58ch;color:rgba(233,232,227,.78);margin:20px 0 0;}
+  .story em{font-family:var(--display);font-size:1.08em;color:var(--board);}
+
+  /* start: closing call to action, one door per product */
+  .doors{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:34px;}
+  @media (max-width:900px){.doors{grid-template-columns:1fr;}}
+  .door{background:var(--board);padding:26px 26px 28px;display:flex;flex-direction:column;gap:10px;min-width:0;}
+  .door .mono{color:var(--patina);}
+  .door h3{font-family:var(--display);font-weight:500;font-size:28px;line-height:1.1;margin:4px 0 0;}
+  .door p{margin:0 0 8px;color:var(--ink-soft);font-size:15.5px;line-height:1.6;}
+  .door .cta{margin-top:auto;align-self:stretch;text-align:center;white-space:nowrap;padding:15px 12px;letter-spacing:.12em;}
+  .doors-after{margin:22px 0 0;color:var(--ink-soft);}
+  .doors-after a{color:var(--patina);}
+
+  /* company */
+  .facts{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);}
+  @media (max-width:640px){.facts{grid-template-columns:1fr;}}
+  .facts > div{background:var(--board);padding:20px 24px;}
+  .facts dt{font-size:12.5px;font-weight:600;color:var(--pewter);letter-spacing:.02em;}
+  .facts dd{margin:6px 0 0;font-size:16px;color:var(--ink);}
+  .facts a{color:var(--patina);}
+
+  /* footer */
+  .foot{border-top:1px solid var(--rule);padding-top:44px;padding-bottom:56px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px;}
+  @media (max-width:820px){.foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.foot-brand{grid-column:1 / -1;}}
+  .foot-brand{display:flex;flex-direction:column;gap:6px;}
+  .foot-mark{font-family:var(--display);font-weight:500;font-size:17px;letter-spacing:.26em;text-transform:uppercase;color:var(--ink);white-space:nowrap;}
+  .foot-tagline{font-size:13px;color:var(--pewter);}
+  .foot-col h4{margin:0 0 12px;font-family:var(--mono);font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--pewter);}
+  .foot-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;}
+  .foot-col a{font-size:14.5px;color:var(--ink);text-decoration:none;}
+  .foot-col a:hover{color:var(--patina);}
+  .foot-col .soon{font-size:12px;color:var(--pewter);}
+  .foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:36px;padding-top:20px;border-top:1px solid var(--rule);}
+  .foot-copy{font-size:13px;color:var(--pewter);}
+  .foot-entity{margin:20px 0 0;max-width:72ch;font-size:13px;line-height:1.7;color:var(--ink-soft);}
+  .foot-note{margin:12px 0 0;max-width:78ch;font-size:12.5px;line-height:1.7;color:var(--pewter);}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation:none !important;transition:none !important;}
+    .medal .rosette circle{stroke-dashoffset:0;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="wrap topstrip-inner">
+    <span>Looking for one specific coin?</span>
+    <a href="#concierge">Brief the Concierge →</a>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="wordmark" href="#top">Kabinet<span class="tm">™</span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-trigger" id="products-trigger" href="#products" aria-expanded="false" aria-controls="products-menu">Products
+        <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+      <a href="#who">Who it’s for</a>
+      <a href="#record">The record</a>
+      <a href="#story">Why 1565</a>
+      <a href="#company">Company</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+    <div class="menu" id="products-menu" role="region" aria-label="Kabinet products">
+      <div class="menu-head"><span class="mono">One purpose, three products</span><span class="mono">Coins first</span></div>
+      <a class="menu-item" href="#appraisal">
+        <span class="num">I</span><span class="name">Appraisal</span><span class="pill">Available</span>
+        <span class="line">Know what a coin is worth. A value range from published results for comparable examples.</span>
+      </a>
+      <a class="menu-item" href="#concierge">
+        <span class="num">II</span><span class="name">Concierge</span><span class="pill">By subscription</span>
+        <span class="line">Find the one you’re missing. We search auctions and dealers and vet every candidate.</span>
+      </a>
+      <a class="menu-item" href="#portfolio">
+        <span class="num">III</span><span class="name">Portfolio</span><span class="pill soon">Coming soon</span>
+        <span class="line">Keep the record. Your whole collection, valued and ready to share when you choose.</span>
+      </a>
+      <a class="menu-foot" href="#who">Not sure where to start? Find your product →</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO: the purpose, then the three products at a glance ============ -->
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="hero-grid">
+      <div>
+        <p class="mono eyebrow">One purpose · Three products · Coins first</p>
+        <h1 id="hero-title"><span>Know the price.</span><span class="soft">Reach the market.</span></h1>
+        <p class="hero-sub">Kabinet brings price intelligence and liquidity to collectibles. A coin’s value lives in its history: what it is, where it has been and what it sold for. We turn that history into a price you can trust and a market you can reach, starting with coins.</p>
+        <div class="actions">
+          <a class="cta" href="#products">See the three products</a>
+          <a class="quiet-link" href="#who">Which one is for me?</a>
+        </div>
+      </div>
+
+      <svg class="medal" viewBox="-200 -200 400 400" role="img" aria-label="An engraved medallion inscribed Kabinet, Anno MDLXV">
+        <defs>
+          <path id="rimPath" d="M 0,-163 a 163,163 0 1,1 0,326 a 163,163 0 1,1 0,-326"/>
+        </defs>
+        <circle class="face" r="196"/>
+        <g class="beads" id="beads"></g>
+        <circle class="hair" r="178"/>
+        <text class="rim-text"><textPath href="#rimPath" textLength="1018" lengthAdjust="spacing">KABINET · ANNO MDLXV · KABINET · ANNO MDLXV · KABINET · ANNO MDLXV ·</textPath></text>
+        <circle class="hair" r="150"/>
+        <g class="braid" id="braid"></g>
+        <g class="rosette" id="rosette"></g>
+        <g class="seed" id="seed"></g>
+        <circle class="center" r="29"/>
+        <text class="center-text" text-anchor="middle" dominant-baseline="central">1565</text>
+      </svg>
+    </div>
+
+    <div class="map">
+      <div class="map-head">
+        <span class="mono">The Kabinet products</span>
+        <a class="arrow-link" href="#who">Find the one for you</a>
+      </div>
+      <div class="map-grid">
+        <a class="map-card" href="#appraisal">
+          <span class="map-kicker"><span class="mono">Price intelligence</span><span class="n mono">I</span></span>
+          <h3>Appraisal</h3>
+          <p class="line">Know what a coin is worth.</p>
+          <p class="for"><b>For</b> owners, heirs and collectors deciding what to keep, upgrade or sell.</p>
+          <span class="map-foot"><span class="status">Available</span><span class="go">Explore →</span></span>
+        </a>
+        <a class="map-card" href="#concierge">
+          <span class="map-kicker"><span class="mono">Liquidity</span><span class="n mono">II</span></span>
+          <h3>Concierge</h3>
+          <p class="line">Find the one you’re missing.</p>
+          <p class="for"><b>For</b> collectors completing a set or hunting one specific coin, grade or pedigree.</p>
+          <span class="map-foot"><span class="status">Available by subscription</span><span class="go">Explore →</span></span>
+        </a>
+        <a class="map-card" href="#portfolio">
+          <span class="map-kicker"><span class="mono">The record</span><span class="n mono">III</span></span>
+          <h3>Portfolio</h3>
+          <p class="line">Keep the record.</p>
+          <p class="for"><b>For</b> collectors, families and advisors who hold a collection over time.</p>
+          <span class="map-foot"><span class="status status-soon">Coming soon</span><span class="go">Explore →</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PURPOSE: the problem and how each product answers it ============ -->
+  <section class="band band-rule" id="purpose" aria-labelledby="purpose-title">
+    <div class="wrap split thesis">
+      <p class="side">Why it matters</p>
+      <div>
+        <h2 class="lede" id="purpose-title">Collectibles hold real value. What they lack is a price you can see and a market you can reach.</h2>
+        <p class="follow">Two coins can look alike and be worth very different amounts. The difference lies in what can be proven about them.</p>
+        <p class="body-copy">Grade, variety, pedigree and sale history carry the value. That evidence exists, but it’s scattered across certification databases, auction archives, dealer listings and old invoices. So prices stay opaque, and buying or selling the right coin still depends on who you know. Every Kabinet product works on one of those two problems.</p>
+
+        <div class="pillars">
+          <div class="pillar">
+            <span class="mono">Price intelligence</span>
+            <h3>A price you can trust</h3>
+            <p>We bring the evidence into one record for each coin and set it against published results for comparable examples, so every estimate shows where it came from.</p>
+            <div class="via"><span>Delivered by</span><a href="#appraisal">Appraisal</a><a href="#portfolio">Portfolio</a></div>
+          </div>
+          <div class="pillar">
+            <span class="mono">Liquidity</span>
+            <h3>A market you can reach</h3>
+            <p>We search auctions and dealers on your side of the table and keep records a buyer can rely on, so the right coin changes hands at the right price.</p>
+            <div class="via"><span>Delivered by</span><a href="#concierge">Concierge</a><a href="#portfolio">Portfolio</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHO IT'S FOR: route each reader to a product ============ -->
+  <section class="band band-rule" id="who" aria-labelledby="who-title">
+    <div class="wrap split">
+      <p class="side">Who it’s for</p>
+      <div>
+        <h2 class="h2" id="who-title">Start from where you are.</h2>
+        <p class="body-copy">Each product answers a different question. Pick the one that sounds like you and we’ll show you where to begin.</p>
+
+        <div class="finder">
+          <ul class="finder-list" role="tablist" aria-label="Choose what describes you" aria-orientation="vertical">
+            <li><button class="persona" role="tab" id="p-owner" aria-controls="fp-owner" aria-selected="true" tabindex="0"><span class="say">“I have coins and don’t know what they’re worth.”</span><span class="who">Owners</span><span class="chev" aria-hidden="true">→</span></button></li>
+            <li><button class="persona" role="tab" id="p-hunter" aria-controls="fp-hunter" aria-selected="false" tabindex="-1"><span class="say">“I’m looking for one specific coin.”</span><span class="who">Active collectors</span><span class="chev" aria-hidden="true">→</span></button></li>
+            <li><button class="persona" role="tab" id="p-heir" aria-controls="fp-heir" aria-selected="false" tabindex="-1"><span class="say">“I’ve inherited a collection.”</span><span class="who">Heirs and executors</span><span class="chev" aria-hidden="true">→</span></button></li>
+            <li><button class="persona" role="tab" id="p-seller" aria-controls="fp-seller" aria-selected="false" tabindex="-1"><span class="say">“I’m thinking about selling.”</span><span class="who">Sellers</span><span class="chev" aria-hidden="true">→</span></button></li>
+            <li><button class="persona" role="tab" id="p-advisor" aria-controls="fp-advisor" aria-selected="false" tabindex="-1"><span class="say">“I look after collections for others.”</span><span class="who">Family offices and advisors</span><span class="chev" aria-hidden="true">→</span></button></li>
+          </ul>
+
+          <div>
+            <div class="finder-panel is-active" id="fp-owner" role="tabpanel" aria-labelledby="p-owner">
+              <span class="mono">Your route</span>
+              <ol class="route">
+                <li><span class="step">Start with</span><div><h4>Appraisal <span class="status">Available</span></h4><p>Send photos and get a value range drawn from published results for comparable examples. Decide what to keep, insure or sell with numbers in hand.</p><a class="arrow-link" href="#appraisal">See Appraisal</a></div></li>
+                <li><span class="step">Then</span><div><h4>Portfolio <span class="status status-soon">Coming soon</span></h4><p>Keep every coin identified and valued in one record, instead of a drawer of envelopes and receipts.</p><a class="arrow-link" href="#portfolio">See Portfolio</a></div></li>
+              </ol>
+            </div>
+            <div class="finder-panel" id="fp-hunter" role="tabpanel" aria-labelledby="p-hunter">
+              <span class="mono">Your route</span>
+              <ol class="route">
+                <li><span class="step">Start with</span><div><h4>Concierge <span class="status">By subscription</span></h4><p>Tell us the coin, the grade and your budget. We search auctions and dealers, vet every candidate and bring you the best options. Nothing is bought until you approve.</p><a class="arrow-link" href="#concierge">See Concierge</a></div></li>
+                <li><span class="step">Then</span><div><h4>Portfolio <span class="status status-soon">Coming soon</span></h4><p>Record the coin, its provenance and what you paid on the day it arrives.</p><a class="arrow-link" href="#portfolio">See Portfolio</a></div></li>
+              </ol>
+            </div>
+            <div class="finder-panel" id="fp-heir" role="tabpanel" aria-labelledby="p-heir">
+              <span class="mono">Your route</span>
+              <ol class="route">
+                <li><span class="step">Start with</span><div><h4>Appraisal <span class="status">Available</span></h4><p>Get a value range for each coin before deciding what to keep, divide or sell. No need to know numismatics to begin: photos are enough.</p><a class="arrow-link" href="#appraisal">See Appraisal</a></div></li>
+                <li><span class="step">Then</span><div><h4>Portfolio <span class="status status-soon">Coming soon</span></h4><p>One record the family can share, when it chooses, with an insurer, the other heirs or a buyer.</p><a class="arrow-link" href="#portfolio">See Portfolio</a></div></li>
+              </ol>
+            </div>
+            <div class="finder-panel" id="fp-seller" role="tabpanel" aria-labelledby="p-seller">
+              <span class="mono">Your route</span>
+              <ol class="route">
+                <li><span class="step">Start with</span><div><h4>Appraisal <span class="status">Available</span></h4><p>Know the range that comparable examples have sold for before you speak to an auction house or a dealer.</p><a class="arrow-link" href="#appraisal">See Appraisal</a></div></li>
+                <li><span class="step">Then</span><div><h4>Portfolio <span class="status status-soon">Coming soon</span></h4><p>Hand a buyer a documented record of grade, provenance and sale history. Evidence shortens negotiations.</p><a class="arrow-link" href="#portfolio">See Portfolio</a></div></li>
+              </ol>
+            </div>
+            <div class="finder-panel" id="fp-advisor" role="tabpanel" aria-labelledby="p-advisor">
+              <span class="mono">Your route</span>
+              <ol class="route">
+                <li><span class="step">Start with</span><div><h4>Portfolio <span class="status status-soon">Coming soon</span></h4><p>Every holding identified, valued against recent sales and ready to share with an insurer, an heir or a buyer. Join the early list to shape it.</p><a class="arrow-link" href="#portfolio">See Portfolio</a></div></li>
+                <li><span class="step">Also</span><div><h4>Concierge <span class="status">By subscription</span></h4><p>Source specific coins on a client’s behalf, with every candidate vetted and every price approved before purchase.</p><a class="arrow-link" href="#concierge">See Concierge</a></div></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS: one deep dive per product ============ -->
+  <section class="band band-rule" id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="split">
+        <p class="side">What Kabinet does</p>
+        <div>
+          <h2 class="h2" id="products-title">Three products. One purpose.</h2>
+          <p class="lede-sm">Know what a coin is worth. Find the one you’re missing. Keep the record.</p>
+        </div>
+      </div>
+
+      <!-- I · Appraisal -->
+      <article class="prod" id="appraisal" aria-labelledby="appraisal-title">
+        <div class="prod-info">
+          <div class="prod-kicker"><span class="n mono">I</span><span class="mono">Price intelligence</span></div>
+          <h3 id="appraisal-title">Appraisal</h3>
+          <span class="status">Available</span>
+          <p class="prod-line">Know what a coin is worth.</p>
+          <p class="prod-desc">Send photos of a coin and get a value range drawn from published results for comparable examples. It’s an estimate to decide with, not a formal appraisal.</p>
+
+          <p class="mono prod-sub">Who it’s for</p>
+          <ul class="for-list">
+            <li>Owners who want to know what they hold</li>
+            <li>Heirs and executors settling an estate</li>
+            <li>Collectors deciding what to keep, upgrade or sell</li>
+          </ul>
+
+          <p class="mono prod-sub">How it works</p>
+          <ol class="steps">
+            <li>Send clear photos of both sides, and the holder or certificate if there is one.</li>
+            <li>We identify the coin and find published results for comparable examples by grade.</li>
+            <li>You receive a value range and the results behind it.</li>
+          </ol>
+
+          <div class="actions">
+            <a class="cta" href="mailto:hello@kabinetcollectors.com?subject=Appraisal%20request">Request an appraisal</a>
+          </div>
+        </div>
+
+        <div class="mock" role="img" aria-label="Illustrative Appraisal estimate: a value range for a graded gold coin, with comparable published results plotted on a scale.">
+          <div class="mock-head"><span class="mock-title">Estimate</span><span class="mock-tag">Illustrative example</span></div>
+          <div class="mock-body">
+            <div class="ap-id">
+              <div class="mini-coins" aria-hidden="true">
+                <svg class="mini-coin" viewBox="-40 -40 80 80" data-coin="a"></svg>
+                <svg class="mini-coin" viewBox="-40 -40 80 80" data-coin="b"></svg>
+              </div>
+              <dl>
+                <div><dt class="lbl">Identification</dt><dd>Gold issue, 1911, mint mark S</dd></div>
+                <div><dt class="lbl">Condition</dt><dd>MS 63, certified</dd></div>
+              </dl>
+            </div>
+            <div class="ap-range">
+              <span class="lbl">Estimated range</span>
+              <span class="ap-value">$1,200 – $1,450</span>
+              <div class="scale" aria-hidden="true">
+                <div class="scale-line"></div>
+                <div class="scale-band" style="left:33.3%;width:27.8%"></div>
+                <span class="dot" style="left:8%"></span>
+                <span class="dot" style="left:19%"></span>
+                <span class="dot hi" style="left:36%"></span>
+                <span class="dot hi" style="left:41%"></span>
+                <span class="dot hi" style="left:47%"></span>
+                <span class="dot hi" style="left:52%"></span>
+                <span class="dot hi" style="left:58%"></span>
+                <span class="dot" style="left:74%"></span>
+                <span class="dot" style="left:91%"></span>
+                <div class="scale-axis"><span>$900</span><span>$1,350</span><span>$1,800</span></div>
+              </div>
+              <p class="ap-note">9 published results for comparable examples · last 24 months</p>
+            </div>
+          </div>
+          <div class="mock-foot">An estimate to decide with, not a formal appraisal.</div>
+        </div>
+      </article>
+
+      <!-- II · Concierge -->
+      <article class="prod prod--flip" id="concierge" aria-labelledby="concierge-title">
+        <div class="prod-info">
+          <div class="prod-kicker"><span class="n mono">II</span><span class="mono">Liquidity</span></div>
+          <h3 id="concierge-title">Concierge</h3>
+          <span class="status">Available by subscription</span>
+          <p class="prod-line">Find the one you’re missing.</p>
+          <p class="prod-desc">Tell us the coin you’re looking for. We search auctions and dealers, check each candidate and bring you the best options.</p>
+
+          <p class="mono prod-sub">Who it’s for</p>
+          <ul class="for-list">
+            <li>Collectors completing a set or a type collection</li>
+            <li>Buyers hunting one specific coin, grade or pedigree</li>
+            <li>Families and advisors buying on someone else’s behalf</li>
+          </ul>
+
+          <p class="mono prod-sub">How it works</p>
+          <ol class="steps">
+            <li>Tell us the coin, the grade and your budget.</li>
+            <li>We search the market and vet every candidate.</li>
+            <li>You approve the coin and the price before anything is bought.</li>
+          </ol>
+
+          <div class="actions">
+            <a class="cta" href="mailto:hello@kabinetcollectors.com?subject=Concierge%20request">Brief the Concierge</a>
+          </div>
+          <p class="prod-note">We’re on the collector’s side. Kabinet doesn’t sell coins from its own stock.</p>
+        </div>
+
+        <div class="mock" role="img" aria-label="Illustrative Concierge search: a brief for a silver coin and four vetted candidates from auctions and dealers, one recommended and awaiting approval.">
+          <div class="mock-head"><span class="mock-title">Search brief</span><span class="mock-tag">Illustrative example</span></div>
+          <div class="mock-body">
+            <dl class="brief">
+              <div><dt class="lbl">Coin</dt><dd>Silver issue, 1916</dd></div>
+              <div><dt class="lbl">Grade</dt><dd>MS 64 or better</dd></div>
+              <div><dt class="lbl">Budget</dt><dd>Up to $3,000</dd></div>
+            </dl>
+            <table class="cands">
+              <thead><tr><th>Candidate</th><th>Grade</th><th class="num">Price</th><th>Vetting</th></tr></thead>
+              <tbody>
+                <tr class="pick"><td>Auction, lot 412</td><td>MS 64</td><td class="num">$2,750</td><td><span class="flag ok">Recommended</span></td></tr>
+                <tr><td>Dealer listing</td><td>MS 64</td><td class="num">$2,900</td><td><span class="flag ok">Passed</span></td></tr>
+                <tr><td>Dealer listing</td><td>MS 64</td><td class="num">$2,400</td><td><span class="flag warn">Cleaned surface</span></td></tr>
+                <tr><td>Auction, lot 1180</td><td>MS 65</td><td class="num">$3,400</td><td><span class="flag no">Over budget</span></td></tr>
+              </tbody>
+            </table>
+            <div class="approve" aria-hidden="true">
+              <p>Lot 412 · awaiting your approval</p>
+              <div class="fake-btns"><span class="fake-btn">Approve</span><span class="fake-btn alt">Pass</span></div>
+            </div>
+          </div>
+          <div class="mock-foot">You approve the coin and the price before anything is bought.</div>
+        </div>
+      </article>
+
+      <!-- III · Portfolio -->
+      <article class="prod" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="prod-info">
+          <div class="prod-kicker"><span class="n mono">III</span><span class="mono">The record</span></div>
+          <h3 id="portfolio-title">Portfolio</h3>
+          <span class="status status-soon">Coming soon</span>
+          <p class="prod-line">Keep the record.</p>
+          <p class="prod-desc">Your whole collection in one place: each coin identified, valued against recent sales and kept as a record you can share, when you choose, with an insurer, an heir or a buyer.</p>
+
+          <p class="mono prod-sub">Who it’s for</p>
+          <ul class="for-list">
+            <li>Collectors with more coins than a spreadsheet can keep track of</li>
+            <li>Families planning how a collection passes on</li>
+            <li>Family offices and advisors reporting on scarce assets</li>
+          </ul>
+
+          <p class="mono prod-sub">What it keeps</p>
+          <ol class="steps">
+            <li>Each coin identified, with its grade and certification.</li>
+            <li>Values checked against recent sales of comparable examples.</li>
+            <li>A record you share only when you choose, and only with whom you choose.</li>
+          </ol>
+
+          <div class="actions">
+            <a class="cta" href="mailto:hello@kabinetcollectors.com?subject=Portfolio%20early%20access">Join the early list</a>
+          </div>
+        </div>
+
+        <div class="mock" role="img" aria-label="Illustrative Portfolio view: a private collection of fourteen coins with a total estimated range, four holdings listed and options to share the record with an insurer, an heir or a buyer.">
+          <div class="mock-head"><span class="mock-title">Collection</span><span class="mock-tag">Coming soon · Illustrative</span></div>
+          <div class="mock-body">
+            <div class="pf-sum">
+              <div><span class="lbl">Estimated value</span><span class="ap-value">$38,400 – $45,100</span></div>
+              <div class="count">14 coins<br>Checked against recent sales</div>
+            </div>
+            <table class="holdings">
+              <tbody>
+                <tr><td>Gold issue, 1911</td><td class="g">MS 63</td><td class="r">$1,200 – $1,450</td></tr>
+                <tr><td>Silver issue, 1916</td><td class="g">MS 64</td><td class="r">$2,600 – $2,950</td></tr>
+                <tr><td>Copper issue, 1853</td><td class="g">AU 58</td><td class="r">$640 – $780</td></tr>
+                <tr><td>Silver issue, 1889</td><td class="g">MS 65</td><td class="r">$4,100 – $4,800</td></tr>
+                <tr class="more"><td colspan="3">and 10 more</td></tr>
+              </tbody>
+            </table>
+            <div class="share" aria-hidden="true">
+              <span class="lbl">Share record with</span>
+              <span class="chip on">Insurer</span><span class="chip">Heir</span><span class="chip">Buyer</span>
+            </div>
+          </div>
+          <div class="mock-foot">Private by default. Nothing is shared until you choose.</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ THE RECORD: what ties the products together ============ -->
+  <section class="band band-rule" id="record" aria-labelledby="record-title">
+    <div class="wrap record-grid">
+      <div>
+        <p class="side">One record per object</p>
+        <h2 class="h2" id="record-title" style="margin-top:18px">Coins first. The rest of the cabinet next.</h2>
+        <p class="body-copy">The three products share one record per object. Any scarce object can be described by the same five things: what it is, its condition, its history, what comparable examples sold for and where it’s held. We start with coins and plan to add watches, art, wine, collector cars and handbags, one category at a time.</p>
+        <ul class="flow">
+          <li><b>Appraisal</b><span>reads the record to price the object.</span></li>
+          <li><b>Concierge</b><span>checks it before anything is bought.</span></li>
+          <li><b>Portfolio</b><span>keeps it, and shares it when you choose.</span></li>
+        </ul>
+      </div>
+
+      <div class="record">
+        <div class="record-head">
+          <span class="record-title" id="rec-cat">Coins</span>
+          <span class="record-state" id="rec-state">Available now</span>
+        </div>
+        <div class="tabs" role="group" aria-label="Collecting categories">
+          <button class="tab" aria-selected="true" data-i="0">Coins</button>
+          <button class="tab" aria-selected="false" data-i="1">Watches</button>
+          <button class="tab" aria-selected="false" data-i="2">Art</button>
+          <button class="tab" aria-selected="false" data-i="3">Wine</button>
+          <button class="tab" aria-selected="false" data-i="4">Cars</button>
+          <button class="tab" aria-selected="false" data-i="5">Handbags</button>
+        </div>
+        <dl class="fields" id="fields" aria-live="polite">
+          <div class="field"><dt>Identification <span class="uses">All three</span></dt><dd data-f="id">Issue, date, mint mark, die variety</dd></div>
+          <div class="field"><dt>Condition <span class="uses">Appraisal · Concierge</span></dt><dd data-f="cond">Assigned grade, certification number, surface notes</dd></div>
+          <div class="field"><dt>Provenance <span class="uses">Concierge · Portfolio</span></dt><dd data-f="prov">Auction appearances, collection pedigree, catalogue citations</dd></div>
+          <div class="field"><dt>Reference points <span class="uses">Appraisal</span></dt><dd data-f="mkt">Published results for comparable examples by grade</dd></div>
+          <div class="field"><dt>Recorded holding <span class="uses">Portfolio</span></dt><dd data-f="hold">Owner-reported location, insurance schedule, owning entity</dd></div>
+        </dl>
+        <div class="record-foot">The structure of a Kabinet record. Select a category to see its fields.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW WE WORK ============ -->
+  <section class="band band-rule" aria-labelledby="work-title">
+    <div class="wrap split">
+      <p class="side" id="work-title">How we work</p>
+      <ul class="principles">
+        <li>
+          <h3>On the collector’s side</h3>
+          <p>Kabinet is not an auction house, a dealer or a grading service, and we don’t sell coins from our own stock. Our job is to find the right coin at the right price for you.</p>
+        </li>
+        <li>
+          <h3>Estimates, not appraisals</h3>
+          <p>Values in Kabinet come from published sale results. They’re a guide for your decisions, not a formal appraisal for insurance, tax or legal purposes.</p>
+        </li>
+        <li>
+          <h3>Your collection stays private</h3>
+          <p>What you record in Kabinet is yours. We don’t publish your holdings without your permission, and anything we share about the market is aggregated so it can’t identify you or your coins.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ WHY 1565 ============ -->
+  <section class="band story" id="story" aria-labelledby="story-title">
+    <div class="wrap split">
+      <p class="side">Why 1565</p>
+      <div>
+        <p class="numeral" aria-hidden="true">1565</p>
+        <h2 id="story-title">The year collecting got its first manual.</h2>
+        <p>In 1565, Samuel Quiccheberg published the <em>Inscriptiones</em>, often called the first treatise on museums. He wrote it for the princes of Europe, to show why a cabinet of curiosities, a Wunderkammer, was worth building. His point still holds: a well-ordered, well-documented collection teaches more, and every object in it is worth more.</p>
+        <p>Kabinet takes its name from those cabinets, and KABINET 1565 carries their date. The tools are new. The idea is four and a half centuries old.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ START: one door per product ============ -->
+  <section class="band" id="contact" aria-labelledby="contact-title">
+    <div class="wrap split">
+      <p class="side">Contact</p>
+      <div>
+        <h2 class="h2" id="contact-title">Where would you like to start?</h2>
+        <div class="doors">
+          <div class="door">
+            <span class="mono">I · Appraisal</span>
+            <h3>Know what it’s worth</h3>
+            <p>Send photos of a coin and we’ll come back with a value range and the results behind it.</p>
+            <a class="cta" href="mailto:hello@kabinetcollectors.com?subject=Appraisal%20request">Request an appraisal</a>
+          </div>
+          <div class="door">
+            <span class="mono">II · Concierge</span>
+            <h3>Find the one you’re missing</h3>
+            <p>Tell us the coin, the grade and your budget. We’ll search the market for you.</p>
+            <a class="cta" href="mailto:hello@kabinetcollectors.com?subject=Concierge%20request">Brief the Concierge</a>
+          </div>
+          <div class="door">
+            <span class="mono">III · Portfolio</span>
+            <h3>Keep the record</h3>
+            <p>Portfolio is coming soon. Join the early list and help shape it.</p>
+            <a class="cta cta-ghost" href="mailto:hello@kabinetcollectors.com?subject=Portfolio%20early%20access">Join the early list</a>
+          </div>
+        </div>
+        <p class="doors-after">Not sure yet? Write to <a href="mailto:hello@kabinetcollectors.com">hello@kabinetcollectors.com</a> and tell us what you collect, or the one coin you’re still missing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMPANY ============ -->
+  <section class="band band-rule" id="company" aria-labelledby="company-title">
+    <div class="wrap split">
+      <p class="side" id="company-title">Company</p>
+      <dl class="facts">
+        <div><dt>Operated by</dt><dd>Cabinet Ltda., a limited liability company organized in Brazil</dd></div>
+        <div><dt>Registered office</dt><dd>Rua Bernardo Guimarães, 2717, Sala 703, Belo Horizonte, MG, 30140-085, Brazil</dd></div>
+        <div><dt>Business activity</dt><dd>Software, data and collector services</dd></div>
+        <div><dt>General inquiries</dt><dd><a href="mailto:hello@kabinetcollectors.com">hello@kabinetcollectors.com</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="foot-mark">Kabinet 1565<span class="tm">™</span></span>
+        <span class="foot-tagline">Price intelligence and liquidity for collectibles</span>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#appraisal">Appraisal</a></li>
+          <li><a href="#concierge">Concierge</a></li>
+          <li><a href="#portfolio">Portfolio</a> <span class="soon">Soon</span></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Kabinet</h4>
+        <ul>
+          <li><a href="#who">Who it’s for</a></li>
+          <li><a href="#record">The record</a></li>
+          <li><a href="#story">Why 1565</a></li>
+          <li><a href="#company">Company</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@kabinetcollectors.com">Email us</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span class="foot-copy">© 2026 Cabinet Ltda.</span>
+      <span class="foot-copy">The intelligence layer for scarce physical assets</span>
+    </div>
+    <p class="foot-entity">Kabinet is operated by Cabinet Ltda., a limited liability company organized in Brazil, with registered office at Rua Bernardo Guimarães, 2717, Sala 703, Belo Horizonte, MG, 30140-085, Brazil. Email <a href="mailto:hello@kabinetcollectors.com">hello@kabinetcollectors.com</a>.</p>
+    <p class="foot-note">Kabinet provides software, information and collector services. Nothing on this site is investment, legal, tax or insurance advice, or an offer or solicitation to buy or sell any security or fund interest. Value estimates are based on published results, may be incomplete or out of date, and are not formal appraisals. Figures shown in product illustrations are examples, not market data.</p>
+    <p class="foot-note">KABINET™ and KABINET 1565™ are trademarks of Cabinet Ltda.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.documentElement.classList.add("js");
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var NS="http://www.w3.org/2000/svg";
+  function el(tag,attrs,parent){var n=document.createElementNS(NS,tag);for(var k in attrs)n.setAttribute(k,attrs[k]);parent.appendChild(n);return n;}
+  function wave(r,amp,freq,phase,steps){
+    var d="";steps=steps||720;
+    for(var i=0;i<=steps;i++){
+      var t=i/steps*Math.PI*2,rr=r+amp*Math.sin(freq*t+phase);
+      d+=(i?"L":"M")+(rr*Math.cos(t)).toFixed(2)+","+(rr*Math.sin(t)).toFixed(2);
+    }
+    return d+"Z";
+  }
+
+  /* ---- medallion engraving ---- */
+  var beads=document.getElementById("beads");
+  for(var b=0;b<144;b++){var a=b/144*Math.PI*2;el("circle",{class:"bead",r:1.5,cx:(187*Math.cos(a)).toFixed(2),cy:(187*Math.sin(a)).toFixed(2)},beads);}
+  var braid=document.getElementById("braid");
+  for(var k=0;k<5;k++){el("path",{d:wave(140,5,30,k*Math.PI*2/5)},braid);}
+  var rosette=document.getElementById("rosette");
+  var N=60;
+  for(var i=0;i<N;i++){
+    var ang=i/N*Math.PI*2;
+    var c=el("circle",{r:82,cx:(46*Math.cos(ang)).toFixed(2),cy:(46*Math.sin(ang)).toFixed(2)},rosette);
+    c.style.animationDelay=(i*0.022).toFixed(3)+"s";
+  }
+  var seed=document.getElementById("seed");
+  for(var s=0;s<4;s++){el("path",{d:wave(34,2,18,s*Math.PI/2)},seed);}
+
+  /* ---- small engraved coins in the Appraisal illustration ---- */
+  [].forEach.call(document.querySelectorAll(".mini-coin"),function(svg,idx){
+    el("circle",{class:"rim",r:38},svg);
+    el("circle",{class:"hair",r:33},svg);
+    var g=el("g",{class:"ros"},svg);
+    var n=idx?18:24, off=idx?9:12, rr=idx?16:15;
+    for(var j=0;j<n;j++){var t=j/n*Math.PI*2;el("circle",{r:rr,cx:(off*Math.cos(t)).toFixed(2),cy:(off*Math.sin(t)).toFixed(2)},g);}
+    el("path",{d:wave(30,1.2,idx?24:30,0,240)},g);
+  });
+
+  /* ---- products menu ---- */
+  var trigger=document.getElementById("products-trigger");
+  var menu=document.getElementById("products-menu");
+  function setMenu(open){
+    menu.classList.toggle("is-open",open);
+    trigger.setAttribute("aria-expanded",open?"true":"false");
+  }
+  trigger.addEventListener("click",function(e){e.preventDefault();setMenu(!menu.classList.contains("is-open"));});
+  menu.addEventListener("click",function(e){if(e.target.closest("a"))setMenu(false);});
+  document.addEventListener("click",function(e){if(!menu.contains(e.target)&&!trigger.contains(e.target))setMenu(false);});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&menu.classList.contains("is-open")){setMenu(false);trigger.focus();}});
+
+  /* ---- who it's for: persona finder (tabs) ---- */
+  var personas=[].slice.call(document.querySelectorAll(".persona"));
+  function choose(btn,focus){
+    personas.forEach(function(p){
+      var on=p===btn;
+      p.setAttribute("aria-selected",on?"true":"false");
+      p.tabIndex=on?0:-1;
+      var panel=document.getElementById(p.getAttribute("aria-controls"));
+      panel.classList.toggle("is-active",on);
+      if(on&&!reduced){panel.classList.remove("fade-in");void panel.offsetWidth;panel.classList.add("fade-in");}
+    });
+    if(focus)btn.focus();
+  }
+  personas.forEach(function(p,idx){
+    p.addEventListener("click",function(){
+      choose(p);
+      /* on narrow screens the route sits below the list: bring it into view */
+      if(window.innerWidth<=900){
+        var panel=document.getElementById(p.getAttribute("aria-controls"));
+        var r=panel.getBoundingClientRect();
+        if(r.top>window.innerHeight*0.6)panel.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+      }
+    });
+    p.addEventListener("keydown",function(e){
+      var next=null;
+      if(e.key==="ArrowDown"||e.key==="ArrowRight")next=personas[(idx+1)%personas.length];
+      if(e.key==="ArrowUp"||e.key==="ArrowLeft")next=personas[(idx-1+personas.length)%personas.length];
+      if(e.key==="Home")next=personas[0];
+      if(e.key==="End")next=personas[personas.length-1];
+      if(next){e.preventDefault();choose(next,true);}
+    });
+  });
+
+  /* ---- record card ---- */
+  var DATA=[
+    {cat:"Coins",state:"Available now",id:"Issue, date, mint mark, die variety",cond:"Assigned grade, certification number, surface notes",prov:"Auction appearances, collection pedigree, catalogue citations",mkt:"Published results for comparable examples by grade",hold:"Owner-reported location, insurance schedule, owning entity"},
+    {cat:"Watches",state:"Planned",id:"Reference, case and movement numbers, dial configuration",cond:"Service history, originality of parts, case condition",prov:"Original papers, retailer records, prior sales",mkt:"Published results by reference and condition",hold:"Owner-reported location, insurance schedule, owning entity"},
+    {cat:"Art",state:"Planned",id:"Artist, title, date, medium, dimensions",cond:"Condition report, restoration and conservation history",prov:"Chain of title, exhibition record, literature",mkt:"Published results by artist, period, and format",hold:"Owner-reported location, insurance schedule, owning entity"},
+    {cat:"Wine",state:"Planned",id:"Producer, vintage, bottle format, lot composition",cond:"Fill level, label and capsule condition, storage history",prov:"Transfer records, cellar history, prior sales",mkt:"Published results by vintage and format",hold:"Owner-reported cellar, temperature record, owning entity"},
+    {cat:"Collector cars",state:"Planned",id:"Chassis, engine, and body numbers, factory specification",cond:"Restoration and mechanical history, originality assessment",prov:"Ownership chain, factory records, event history",mkt:"Published results by model and specification",hold:"Owner-reported location, registration, insurance schedule"},
+    {cat:"Handbags",state:"Planned",id:"Model, material, hardware, date code",cond:"Wear assessment, authentication result, completeness of set",prov:"Purchase records, prior sales, accompanying items",mkt:"Published results by model and condition",hold:"Owner-reported location, insurance schedule, owning entity"}
+  ];
+  var tabs=[].slice.call(document.querySelectorAll(".tab"));
+  var catEl=document.getElementById("rec-cat");
+  var stateEl=document.getElementById("rec-state");
+  var dds=[].slice.call(document.querySelectorAll("#fields dd"));
+  function render(i){
+    tabs.forEach(function(t,n){t.setAttribute("aria-selected",n===i?"true":"false");});
+    var row=DATA[i];
+    catEl.textContent=row.cat;
+    stateEl.textContent=row.state;
+    stateEl.classList.toggle("is-planned",i!==0);
+    if(reduced){dds.forEach(function(dd){dd.textContent=row[dd.dataset.f];});return;}
+    dds.forEach(function(dd,n){
+      setTimeout(function(){
+        dd.classList.add("is-swapping");
+        setTimeout(function(){dd.textContent=row[dd.dataset.f];dd.classList.remove("is-swapping");},160);
+      },n*50);
+    });
+  }
+  tabs.forEach(function(t){
+    t.addEventListener("click",function(){render(parseInt(t.dataset.i,10));});
+  });
+})();
+</script>
+</body>
+</html>
